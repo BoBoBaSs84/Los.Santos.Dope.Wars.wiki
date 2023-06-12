@@ -1,1 +1,1 @@
-Welcome to the Los.Santos.Dope.Wars wiki!
+# Welcome to the Los.Santos.Dope.Wars wiki!
